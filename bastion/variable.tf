@@ -1,7 +1,7 @@
 variable "bastion_host_name" {
   description = "prady-bastion"
   type        = string 
-    default     = "prady-bastion"   
+    default     = "prady-bastion2"   
 }
 
 variable "bastion_host_dns_name" {
