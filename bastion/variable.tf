@@ -9,3 +9,8 @@ variable "bastion_host_dns_name" {
   type        = string 
     default     = "prady-bastion-dns"   
 }
+
+variable "resource_group_name" {}
+variable "location" {}  
+variable "AzureBastionSubnet_id" {}
+variable "public_ip_address_id" {}

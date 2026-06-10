@@ -5,10 +5,14 @@ variable "SUBNET_NAME" {
 
 variable "SUBNET_BASTION_NAME" {
   type = string
-  default = "prady-subnet-bastion"
+  default = "AzureBastionSubnet"
 }
 
 variable "PIP_NAME" {
   type = string
   default = "prady-public-ip"
 }
+
+variable "resource_group_name" {}
+variable "location" {}  
+variable "vnet_name" {}

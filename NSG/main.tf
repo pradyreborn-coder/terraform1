@@ -1,7 +1,8 @@
 resource "azurerm_network_security_group" "NSG-prady" {
+
   name                = var.NSG_NAME
-  location            = azurerm_resource_group.rg-prady.location
-  resource_group_name = azurerm_resource_group.rg-prady.name
+  location            = var.location
+  resource_group_name = var.resource_group_name
 
   security_rule {
     name                       = "test123"
@@ -20,7 +21,7 @@ resource "azurerm_network_security_group" "NSG-prady" {
   }
   
   security_rule {
-    name                       = "test123"
+    name                       = "test456"
     priority                   = 300
     direction                  = "Inbound"
     access                     = "Allow"
@@ -32,7 +33,7 @@ resource "azurerm_network_security_group" "NSG-prady" {
   }
 
     security_rule {
-        name                       = "test123"
+        name                       = "test789"
         priority                   = 200
         direction                  = "Inbound"
         access                     = "Allow"
