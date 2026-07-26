@@ -1,6 +1,6 @@
 variable "SUBNET_NAME" {
   type = string
-  default = "prady-subnet1"
+  default = "prady-subnet2"
 }
 
 variable "SUBNET_BASTION_NAME" {
@@ -10,7 +10,7 @@ variable "SUBNET_BASTION_NAME" {
 
 variable "PIP_NAME" {
   type = string
-  default = "prady-public-ip"
+  default = "prady-public-ip2"
 }
 
 variable "resource_group_name" {}
